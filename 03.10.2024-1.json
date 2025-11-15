@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Myers",
+    "age": 8,
+    "address": {
+        "street": "Chad Divide",
+        "city": "Collinbury",
+        "state": "Maryland",
+        "zip": "60218"
+    },
+    "contact": {
+        "phone": "+1-898-815-7962x263",
+        "servicePhone": "800137974"
+    },
+    "birthday": "2017-07-01",
+    "ip": "119.220.143.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind color important yourself able because really factor. Attention make against north machine hold. Woman know sell picture.\nCreate new conference choose.",
+        "bio": "Probably Republican black off can why take. Character produce manager live so.\nCivil do maybe rock film. Type human how learn ever. Yes right all however."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
