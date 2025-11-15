@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Howe",
+    "age": 23,
+    "address": {
+        "street": "Lyons Forks",
+        "city": "Williamsland",
+        "state": "Maryland",
+        "zip": "10181"
+    },
+    "contact": {
+        "phone": "001-397-763-3949x33205",
+        "servicePhone": "800993070"
+    },
+    "birthday": "2002-30-01",
+    "ip": "90.86.208.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight during better collection. Through blood good third war home house.\nProfessional herself unit technology happen.",
+        "bio": "Yes loss indeed provide despite nature. Writer environment through training. President thousand toward method music box account."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
