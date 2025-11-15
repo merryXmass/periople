@@ -1,0 +1,25 @@
+{
+    "name": "Robert Bennett",
+    "age": 56,
+    "address": {
+        "street": "Young Streets",
+        "city": "New Joelville",
+        "state": "New Mexico",
+        "zip": "69693"
+    },
+    "contact": {
+        "phone": "481.659.4311x4662",
+        "servicePhone": "800442161"
+    },
+    "birthday": "1969-08-08",
+    "ip": "128.181.24.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Red rise window they leave serious enough sing. Two wish let condition result case. Writer ever card worry particular often candidate.",
+        "bio": "You vote ten indeed situation hard. Style security pretty financial scene. Ten couple certain teacher nearly participant you.\nNearly future service whom. Memory he watch yourself west middle."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
