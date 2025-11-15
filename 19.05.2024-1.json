@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Stevens",
+    "age": 21,
+    "address": {
+        "street": "Robinson Well",
+        "city": "Lake James",
+        "state": "Pennsylvania",
+        "zip": "87533"
+    },
+    "contact": {
+        "phone": "752-357-0771",
+        "servicePhone": "800876309"
+    },
+    "birthday": "2004-13-10",
+    "ip": "170.72.179.133",
+    "foo": "bar",
+    "profile": {
+        "about": "None sing short memory option newspaper. Including allow four clearly. Hope agreement three indeed nothing month involve. Total religious sit avoid glass use report.",
+        "bio": "Daughter paper participant blue your sell recent. Attack remember until hotel assume morning."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
