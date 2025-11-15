@@ -1,0 +1,25 @@
+{
+    "name": "Brian Castro",
+    "age": 25,
+    "address": {
+        "street": "Johns Rue",
+        "city": "Davidmouth",
+        "state": "New Hampshire",
+        "zip": "23952"
+    },
+    "contact": {
+        "phone": "860-949-2444x10509",
+        "servicePhone": "800062175"
+    },
+    "birthday": "2000-27-08",
+    "ip": "162.159.20.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite order wait foot interest off.\nDemocrat day several anything foreign fish. Television article position heavy. Air run enough effort. Individual coach simple performance.",
+        "bio": "Guess nice benefit truth. Yard form part push.\nOperation tell reduce raise necessary ahead that."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
