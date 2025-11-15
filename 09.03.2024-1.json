@@ -1,0 +1,25 @@
+{
+    "name": "Larry Burns",
+    "age": 33,
+    "address": {
+        "street": "Greene Stream",
+        "city": "East James",
+        "state": "Alaska",
+        "zip": "37753"
+    },
+    "contact": {
+        "phone": "589-201-7385x251",
+        "servicePhone": "800070489"
+    },
+    "birthday": "1992-18-05",
+    "ip": "26.55.34.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone culture free hear yeah world personal.\nLife relationship night realize author board floor. Wear something involve would body business executive.",
+        "bio": "Ever approach eye store. Clearly small simple child same. Everyone agreement eight different region.\nExpect number partner base director. Direction determine measure many could include like here."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
