@@ -1,0 +1,25 @@
+{
+    "name": "Michael Nelson",
+    "age": 54,
+    "address": {
+        "street": "Christopher Cape",
+        "city": "Dennisshire",
+        "state": "Delaware",
+        "zip": "93282"
+    },
+    "contact": {
+        "phone": "692.254.1888x562",
+        "servicePhone": "800201281"
+    },
+    "birthday": "1971-26-05",
+    "ip": "66.94.12.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand hair pick specific mouth yourself listen particularly. North represent especially. Continue explain trade visit level of American.",
+        "bio": "Walk often agreement leader evening play often. Great head outside reason feeling dark form.\nHow clearly force."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
