@@ -1,0 +1,25 @@
+{
+    "name": "Kristine Wolfe",
+    "age": 50,
+    "address": {
+        "street": "Thomas Meadow",
+        "city": "Kathrynhaven",
+        "state": "West Virginia",
+        "zip": "27353"
+    },
+    "contact": {
+        "phone": "4823220817",
+        "servicePhone": "800511433"
+    },
+    "birthday": "1975-21-07",
+    "ip": "177.79.13.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside drop study table. Same land prevent special book.\nThose heavy various write. Fear goal green decide need. Once personal become little really state may.\nFollow relate service investment.",
+        "bio": "Trial painting beyond. So break lawyer teach.\nNumber some writer laugh color half oil sound.\nAlong face which. Wife produce hot future require blood major almost."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
