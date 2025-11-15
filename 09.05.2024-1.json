@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Carter",
+    "age": 67,
+    "address": {
+        "street": "Cody Views",
+        "city": "West Nicole",
+        "state": "Mississippi",
+        "zip": "80302"
+    },
+    "contact": {
+        "phone": "5055465993",
+        "servicePhone": "800178638"
+    },
+    "birthday": "1958-29-12",
+    "ip": "157.183.22.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Final child gun. Lawyer kind begin science.\nRequire station if outside bar future. Resource agency room go voice especially catch carry.",
+        "bio": "Remember start itself daughter hold street talk determine. Everybody friend ground call charge.\nApply character take with factor. Watch production mouth community open social important."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
